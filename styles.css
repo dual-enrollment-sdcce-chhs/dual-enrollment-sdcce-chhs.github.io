@@ -127,7 +127,7 @@ a { color: inherit; }
 .school-item h3 { margin: 10px 0 5px; color: var(--white); font-size: 22px; font-weight: 800; }
 .school-item p { margin: 0; color: rgba(255,255,255,.8); font-size: 16px; }
 
-.faq-section { background: var(--white); }
+.faq-section { background: var(--soft); }
 .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 85px; align-items: start; }
 .faq-heading { position: sticky; top: 30px; }
 .faq-heading > p:last-child { max-width: 360px; margin-top: 30px; color: var(--muted); font-size: 16px; }
